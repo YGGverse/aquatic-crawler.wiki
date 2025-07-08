@@ -5,7 +5,7 @@ This crawler requires [patch #233](https://github.com/greatest-ape/aquatic/pull/
 * `git clone https://github.com/YGGverse/aquatic.git && cd aquatic`
 * `git checkout info-hash-api`
 * `cargo build --release -p aquatic_udp`
-* `sudo install sudo install target/release/aquatic_udp /usr/local/bin/aquatic_udp`
+* `sudo install target/release/aquatic_udp /usr/local/bin/aquatic_udp`
 
 ## Configuration
 
