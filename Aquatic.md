@@ -14,7 +14,7 @@ This crawler requires [patch #233](https://github.com/greatest-ape/aquatic/pull/
     * `write_bin_to_file` - set as `true`
     * `bin_info_hash_ipv4_file_path` - set path (if IPv4 in use)
     * `bin_info_hash_ipv6_file_path` - set path (if IPv6 in use)
-* open ports in the firewall according for the `address_ipv4` and `address_ipv6` configuration
+* open ports in the firewall according to the `address_ipv4` and `address_ipv6` configuration
 
 ## Run
 
