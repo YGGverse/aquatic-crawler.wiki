@@ -35,3 +35,4 @@ aquatic-crawler --infohash bin_info_hash_ipv4_file_path\
                 --enable-tcp
 ```
 * replace `bin_info_hash_ipv4_file_path` and `bin_info_hash_ipv6_file_path` with `aquatic` configuration paths
+* replace other options with your values
