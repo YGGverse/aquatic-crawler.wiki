@@ -31,6 +31,9 @@ StandardError=file:/home/aquatic/crawler-error.log
 [Install]
 WantedBy=multi-user.target
 ```
+* this configuration:
+    * generates an RSS feed to a public location using the `hash.bin` source
+    * appends the `--tracker` value (also required for info-hash resolution) to the magnet links
 * to disable errors output, set `StandardError` as `null`
 
 ### Manage
