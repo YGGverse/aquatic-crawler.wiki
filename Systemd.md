@@ -24,6 +24,7 @@ ExecStart=/usr/local/bin/aquatic-crawler\
 	--tracker=udp://[302:68d0:f0d5:b88d::fdb]:6969\
 	--export-rss=/var/www/aquatic/rss.xml\
 	--export-trackers\
+	--index-list\
 	--enable-tcp
 StandardOutput=file:/home/aquatic/crawler-debug.log
 StandardError=file:/home/aquatic/crawler-error.log
