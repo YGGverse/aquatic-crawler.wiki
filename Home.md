@@ -7,7 +7,7 @@ torrent client > aquatic_udp > infohash.bin > aquatic-crawler > * xml.rss
 torrent client                                                  * SQLite DB
 ..                                                              * Manticore full-text search index
                                                                 * /.torrent
-                                                                * /data-preload (to use in web-app)
+                                                                * /data-preload (to use in the web-app)
 ```
 
 1. Run the [aquatic_udp](https://github.com/YGGverse/aquatic-crawler/wiki/Aquatic) tracker with binary export enabled.
