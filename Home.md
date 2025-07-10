@@ -1,1 +1,9 @@
 Welcome to the aquatic-crawler wiki!
+
+## Conception
+
+1. Run the [aquatic_udp](https://github.com/YGGverse/aquatic-crawler/wiki/Aquatic) tracker with binary export enabled.
+2. Add this tracker into your torrent client (and share with others).
+3. Run the [aquatic-crawler](https://github.com/YGGverse/aquatic-crawler) connected to the `aquatic_udp` binary API.
+4. Export the resolved aggregation results to any supported format, such as RSS.
+5. Subscribe to RSS feed updates in your favorite client.
