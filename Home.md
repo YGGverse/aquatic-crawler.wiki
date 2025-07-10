@@ -9,7 +9,6 @@ torrent client                                                  * SQLite DB
                                                                 * /.torrent
                                                                 * /data-preload (to be used in the webapp)
 ```
-### Usage
 
 1. Run the [aquatic_udp](https://github.com/YGGverse/aquatic-crawler/wiki/Aquatic) tracker with binary export enabled.
 2. Add this tracker to your BitTorrent client (and share with others).
