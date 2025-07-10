@@ -20,8 +20,8 @@ Group=aquatic
 # Uncomment if some service starting with delay
 # ExecStartPre=/bin/sleep 60
 ExecStart=/usr/local/bin/aquatic-crawler\
-	--listen=[302:68d0:f0d5:b88d::fdb]:6968\
 	--infohash=/var/www/aquatic/hash.bin\
+	--listen=[302:68d0:f0d5:b88d::fdb]:6968\
 	--tracker=udp://[302:68d0:f0d5:b88d::fdb]:6969\
 	--export-rss=/var/www/aquatic/rss.xml\
 	--export-trackers\
