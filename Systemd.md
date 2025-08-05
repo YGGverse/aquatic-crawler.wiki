@@ -10,8 +10,8 @@ Create new file `/etc/systemd/system/aquatic-crawler.service` with following set
 
 ``` snac.service
 [Unit]
-After=network-online.target
-Wants=network-online.target
+After=network.target
+Wants=network.target
 
 [Service]
 Type=simple
