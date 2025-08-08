@@ -7,7 +7,7 @@ torrent client > aquatic_udp > infohash.bin > aquatic-crawler > * /preload/info-
 torrent client                                                  * /preload/info-hash/torrent-data
                                                                 * /preload/.info-hash/tmp-torrent-data
 ```
-* `tmp-torrent-data` is data pending for preload (auto-removed on complete)
+* `/preload/.info-hash/tmp-torrent-data` is data pending for preload (auto-removed on complete)
 
 ### How to use
 
