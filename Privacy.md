@@ -1,4 +1,4 @@
-The default arguments configuration runs the crawler with DHT and UPnP forwarding disabled, but the current `librqbit` implementation still [likely handles](https://github.com/ikatson/rqbit/issues/469) PEX connections. Use the following tips to enhance your privacy, in addition to the firewall rules.
+The default arguments configuration runs the crawler with DHT and UPnP forwarding disabled, but the current `librqbit` implementation still [likely handles PEX connections](https://github.com/ikatson/rqbit/issues/469). Use the following tips to enhance your privacy, in addition to the firewall rules.
 
 ## The P2P Blocklist
 
