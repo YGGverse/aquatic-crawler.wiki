@@ -14,9 +14,7 @@ aquatic-crawler --blocklist=http://domain.to/blocklist.txt {OTHER_ARGUMENTS}
 
 ### Examples
 
-To block Internet connections (restrict outgoing requests to local network peers only)
-
-`blocklist.txt`
+To block Internet connections (restrict outgoing requests to local network peers only) add following lines to `blocklist.txt`
 ``` blocklist.txt
 Internet IPv4:0.0.0.0/0
 Internet IPv6:2000::/7
