@@ -18,7 +18,8 @@ Type=simple
 User=aquatic
 Group=aquatic
 # Uncomment for debug
-# Environment="RUST_LOG=debug NO_COLOR=1"
+# Environment="RUST_LOG=debug"
+# Environment="NO_COLOR=1"
 # Uncomment if some service starting with delay
 # ExecStartPre=/bin/sleep 60
 ExecStart=/usr/local/bin/aquatic-crawler\
