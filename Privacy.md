@@ -14,7 +14,7 @@ aquatic-crawler --blocklist=http://domain.to/blocklist.txt {OTHER_ARGUMENTS}
 
 ### Examples
 
-Block Internet connections to IPv4
+Block all connections to IPv4
 
 ``` blocklist.txt
 # blocklist.txt
