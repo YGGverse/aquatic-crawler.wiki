@@ -19,3 +19,7 @@ To block Internet connections (restrict outgoing requests to local network peers
 Internet IPv4:0.0.0.0/0
 Internet IPv6:2000::/7
 ```
+
+## Debug connections
+
+See the [Debug](https://github.com/YGGverse/aquatic-crawler/wiki/Debug) page.
