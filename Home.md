@@ -3,11 +3,9 @@ Welcome to the aquatic-crawler wiki!
 ## Conception
 
 ```
-torrent client > aquatic_udp > infohash.bin > aquatic-crawler > * xml.rss
-torrent client                                                  * SQLite DB
-..                                                              * Manticore full-text search index
-                                                                * /.torrent
-                                                                * /data-preload (to be used in the webapp)
+torrent client > aquatic_udp > infohash.bin > aquatic-crawler > * /preload/info-hash.torrent
+torrent client                                                  * /preload/info-hash/torrent-data
+                                                                * /preload/.info-hash/tmp-torrent-data (pending for preload)
 ```
 
 ### How to use
