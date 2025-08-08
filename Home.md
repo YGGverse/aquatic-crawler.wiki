@@ -5,9 +5,9 @@ Welcome to the aquatic-crawler wiki!
 ```
 torrent client > aquatic_udp > infohash.bin > aquatic-crawler > * /preload/info-hash.torrent
 torrent client                                                  * /preload/info-hash/data
-                                                                * /preload/.info-hash/tmp-data
+                                                                * /preload/.info-hash/tmp
 ```
-* `/preload/.info-hash/tmp-data` is data pending for preload (auto-removed on complete)
+* `/preload/.info-hash/tmp` is data pending for preload (auto-removed on complete)
 
 ### How to use
 
