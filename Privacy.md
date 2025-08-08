@@ -18,7 +18,7 @@ Block all connections to IPv4
 
 ``` blocklist.txt
 # blocklist.txt
-Internet IPv4:0.0.0.0-255.255.255.255
+All IPv4:0.0.0.0-255.255.255.255
 ```
 
 ## Debug connections
