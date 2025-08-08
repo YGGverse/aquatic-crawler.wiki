@@ -22,4 +22,4 @@ Internet IPv6:2000::/7
 
 ## Debug connections
 
-See the [Debug](https://github.com/YGGverse/aquatic-crawler/wiki/Debug) page.
+See the [Debug](https://github.com/YGGverse/aquatic-crawler/wiki/Debug) page. For system traffic debug, use [etherape](https://etherape.sourceforge.io) or similar software.
