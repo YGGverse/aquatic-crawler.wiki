@@ -21,7 +21,7 @@ Group=aquatic
 
 # Handling torrents with a large number of files
 # * if you encounter issues such as: 
-#   "Error opening '/path/to/file' in read/write mode.
+#   "Error opening '/path/to/file' in read/write mode."
 # LimitNOFILE=65536
 
 # Uncomment for debug
