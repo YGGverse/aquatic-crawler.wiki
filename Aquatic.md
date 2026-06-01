@@ -47,7 +47,7 @@ aquatic_udp -c /path/to/aquatic.toml
 aquatic_http -c /path/to/aquatic.toml
 ```
 
-### Use
+### Connect aquatic-crawler
 
 [Install](https://github.com/YGGverse/aquatic-crawler#install) and run `aquatic-crawler` with following options:
 
