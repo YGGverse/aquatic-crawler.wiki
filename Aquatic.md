@@ -36,6 +36,17 @@ aquatic_udp -c /path/to/aquatic.toml
 * `cargo build --release -p aquatic_http --features info_hash_api`
 * `sudo install target/release/aquatic_http /usr/local/bin`
 
+**Development**
+
+`.vscode/settings.json`:
+``` settings.json
+{
+    "rust-analyzer.cargo.features": [
+        "info_hash_api"
+    ]
+}
+```
+
 **Configuration**
 
 * `aquatic_http -p > /path/to/aquatic.toml`
